@@ -1,0 +1,23 @@
+{
+  "sauce": {
+    "valido":    { "usuario": "standard_user",   "senha": "secret_sauce" },
+    "bloqueado": { "usuario": "locked_out_user", "senha": "secret_sauce" },
+    "senhaErrada": { "usuario": "standard_user", "senha": "senha_incorreta" },
+    "totalProdutosNoCatalogo": 6
+  },
+  "orange": {
+    "admin":    { "usuario": "Admin", "senha": "admin123" },
+    "invalido": { "usuario": "Admin", "senha": "senha_incorreta" },
+    "usuarioBuscado": "Admin",
+    "usuarioInexistente": "usuario_inexistente_gamer"
+  },
+  "cliente": {
+    "nome": "Gamer",
+    "sobrenome": "Teste",
+    "cep": "58000000"
+  },
+  "automation": {
+    "brinde": "Blue Top",
+    "termoSemResultado": "zzzzxyz"
+  }
+}

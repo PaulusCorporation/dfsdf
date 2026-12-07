@@ -1,0 +1,17 @@
+{
+  "name": "qa-projeto-final-loja-gamer",
+  "version": "1.0.0",
+  "description": "Automação de testes E2E com Cypress, com fluxos escritos no contexto de uma loja de PC gamer",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run --spec \"cypress/e2e/projetoFinal/**\"",
+    "test:sauce": "cypress run --spec \"cypress/e2e/projetoFinal/saucedemoFluxo.cy.js\"",
+    "test:orange": "cypress run --spec \"cypress/e2e/projetoFinal/orangeRH.cy.js\"",
+    "test:automation": "cypress run --spec \"cypress/e2e/projetoFinal/automationExercise.cy.js\""
+  },
+  "keywords": ["cypress", "e2e", "qa", "automacao-de-testes"],
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.2.0"
+  }
+}

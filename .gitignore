@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Artefatos gerados pelo Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
